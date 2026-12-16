@@ -1,4 +1,4 @@
-Common Motion Animations
+## Common Motion Animations
 
 <p align="center">
   <img
