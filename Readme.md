@@ -1,5 +1,13 @@
 Common Motion Animations
 
+<p align="center">
+  <img
+    src="assets/logo/Common-Motion-Animations-cartao-animado.gif"
+    alt="Common Motion Animations"
+    width="700"
+  />
+</p>
+
 An open-source motion graphics skill for AI coding agents.
 
 A structured collection of motion design principles, animation techniques, and implementation guidelines to help AI agents create expressive motion graphics for video projects.
