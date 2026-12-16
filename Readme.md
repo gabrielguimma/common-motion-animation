@@ -1,4 +1,4 @@
-<h1 align="center">## Common Motion Animations</h1>
+<h1 align="center"> Common Motion Animations</h1>
 
 <p align="center">
   <img
