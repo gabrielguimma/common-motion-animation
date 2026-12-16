@@ -1,0 +1,12 @@
+Common Motion Animations
+
+An open-source motion graphics skill for AI coding agents.
+
+A structured collection of motion design principles, animation techniques, and implementation guidelines to help AI agents create expressive motion graphics for video projects.
+
+Project status: In development
+
+Focus: Motion Graphics · Animation · Video Creation
+
+Target: Claude Code 
+
