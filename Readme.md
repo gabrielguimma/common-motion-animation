@@ -2,7 +2,7 @@ Common Motion Animations
 
 <p align="center">
   <img
-    src="assets/logo/Common-Motion-Animations-cartao-animado.gif"
+    src="assets/logo/Common-Motion-Animations-Card.gif"
     alt="Common Motion Animations"
     width="700"
   />
