@@ -24,7 +24,7 @@ Common Motion Animations is an open-source skill designed to help AI coding agen
   <img
     src="assets/logo/Common-Motion-Animations-banner-EN.png"
     alt="Common Motion Animations"
-    width="600"
+    width="750"
   />
 </p>
 
