@@ -355,11 +355,15 @@ To update a cloned copy, run `git pull --ff-only` inside `cmotion-source`. For a
   />
 </p>
 
-The next proposed additions build on the [PULSE walkthrough](#06-how-it-works). The goal is to show how individual techniques work together in a finished shot.
+### 2027 priorities
 
-1. **Produce a narrated title sequence.** Publish a five-second example with the brief, voice cues, animation code, and final render. Mark where the title becomes readable and where the next shot begins.
-2. **Compare frame rates.** Render that sequence at 24, 30, and 60 fps. Publish a timing sheet that maps the same audio cues to frames in each version.
-3. **Automate library checks.** Check internal links, flag missing GIF or PNG files, and verify that each study appears in its gallery before publishing an update.
+In 2027, we plan to extend Common Motion Animations from a reference library into a toolkit for building, rendering, and reviewing motion graphics.
+
+1. **Rendering engine.** Build a dedicated renderer or standardize on an existing one so the same scene can be rendered consistently across projects.
+2. **Reusable animation components.** Turn techniques such as title reveals, transitions, and camera moves into runnable components with adjustable timing, easing, and layout.
+3. **Art direction presets.** Create ready-to-use combinations of typography, color, lighting, and motion that give a sequence a coherent visual style.
+4. **Automated visual checks.** Compare rendered frames with approved references and flag issues such as clipped text, missing layers, and unexpected shifts in position.
+5. **Persistent brand profiles.** Save each brand’s colors, fonts, logo rules, and motion preferences so new projects can reuse the same visual identity.
 
 ## 10. Use of AI
 
