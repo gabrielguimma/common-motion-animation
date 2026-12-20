@@ -8,8 +8,6 @@
 
 ## 01. Overview
 
-**Common Motion Animations** is an open-source skill that helps Claude Code and OpenAI Codex create motion graphics for video. It pairs code with **over 1,000 visual references** to show how to time a title to speech, control acceleration, and connect shots.
-
 <p align="center">
   <img
     src="assets/logo/Common-Motion-Animations-Depth.gif"
@@ -18,16 +16,31 @@
   />
 </p>
 
+**Common Motion Animations** is an open-source skill that helps Claude Code and OpenAI Codex create motion graphics for video. It pairs code with **over 1,000 visual references** to show how to time a title to speech, control acceleration, and connect shots.
+
 ## 02. Using the library
 
+<p align="center">
+  <img src="assets/panels/library.gif" alt="The library groups 24 modules into six principles, eleven technique families and seven implementation guides." width="900" />
+</p>
+
+Start with [SKILL.md](SKILL.md) and choose the question you want to answer. For a title like **PULSE** in [How it works](#06-how-it-works), you can follow one idea through three parts of the library.
+
+| Question | Where to look | What to try |
+| --- | --- | --- |
+| How should the letters move? | [Principles](SKILL.md#3-shared-principles) | Compare [easing curves](#04-easing-curves) over the same distance. Pick one that lets the letters settle before the reading hold. |
+| How should the word appear? | [Techniques](SKILL.md#4-motion-design-techniques) | Compare [five character-by-character reveals](examples/type.md#character-by-character-animation). Watch how the delay between letters changes the rhythm. |
+| How do I build it? | [Implementation](references/implementation) | Use the [frame timing guide](references/implementation/timebase.md) to turn the chosen delay into keyframes at your delivery rate. |
+
+Browse the [12 galleries](examples/README.md) for all 500 studies. Play a GIF to judge the rhythm, then open its paired PNG to compare four frames.
 
 ## 03. Animation techniques
-
-An animation technique defines what changes in a shot. A mask reveals part of a title, a camera move changes the viewpoint, and a transition connects two shots. Use the [technique selector](SKILL.md#412-technique-selection-and-failure-modes) to choose an approach for your scene.
 
 <p align="center">
   <img src="assets/panels/techniques.gif" alt="Animated overview of all 11 technique families, from movement and typography to data graphics and looping." width="900" />
 </p>
+
+An animation technique defines what changes in a shot. A mask reveals part of a title, a camera move changes the viewpoint, and a transition connects two shots. Use the [technique selector](SKILL.md#412-technique-selection-and-failure-modes) to choose an approach for your scene.
 
 **Explore all 89 techniques.** Open a family to compare its studies side by side. Select a technique name for its individual GIF, or follow the guide for instructions.
 
@@ -198,11 +211,11 @@ Track one point across the loop boundary. Compare continuous rotation with a pin
 
 ## 04. Easing curves
 
-Easing controls **how fast a movement unfolds**. Read each graph from left to right for time and from bottom to top for progress. A steeper curve means faster movement. The white dot follows the curve, and the sphere below shows the resulting position.
-
 <p align="center">
   <img src="assets/panels/easing.gif" alt="Seven cubic Bézier presets compared with linear motion over two seconds. Overshoot Out passes the target, while Anticipate starts by moving backward." width="900" />
 </p>
+
+Easing controls **how fast a movement unfolds**. Read each graph from left to right for time and from bottom to top for progress. A steeper curve means faster movement. The white dot follows the curve, and the sphere below shows the resulting position.
 
 Every sphere has the same start and end points and **two seconds** to move. **Linear** is the constant-speed reference. Watch **Anticipate** move backward at the start and **Overshoot Out** pass the finish before settling.
 
@@ -223,9 +236,42 @@ Find the [Bézier control points and YAML presets](references/shared-principles/
 
 ## 06. How it works
 
+<p align="center">
+  <img src="assets/panels/workflow.gif" alt="PULSE rises into view one letter at a time, holds, then exits upward. A playhead tracks all 100 frames." width="900" />
+</p>
+
+The [workflow](SKILL.md#6-execution-workflow) turns a brief into a shot plan, then guides the agent through implementation and review. Try this brief with the skill enabled.
+
+> Animate the word PULSE in four seconds at 25 fps. Bring the letters up from below, two frames apart. Keep the full word still for 2.4 seconds, then move the letters off the top in the same order.
+
+| Phase | Frames at 25 fps | What to check |
+| --- | --- | --- |
+| Enter | 00–19 | Start a new letter every two frames. Give each letter 12 frames to arrive. |
+| Hold | 20–79 | Keep all five letters on the same baseline for 60 frames. |
+| Exit | 80–99 | Repeat the two-frame stagger and clear the title before the loop restarts. |
+
+Play the shot at normal speed, then inspect frames **20**, **79**, and **99** for readability and clipping. Use the [final technical audit](SKILL.md#84-final-technical-audit) before export.
 
 ## 07. Installation
 
+<p align="center">
+  <img src="assets/panels/installation.gif" alt="SKILL.md and the references, examples and assets folders go together inside cmotion/." width="900" />
+</p>
+
+[Download the repository ZIP](https://github.com/gabrielguimma/common-motion-animation-/archive/refs/heads/main.zip) and extract it. For a project installation, create the folder for your coding agent at the root of the project where you want to use the skill.
+
+| Agent | Destination folder | Invoke with |
+| --- | --- | --- |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/cmotion/` | `/cmotion` |
+| [OpenAI Codex](https://learn.chatgpt.com/docs/build-skills) | `.agents/skills/cmotion/` | `$cmotion` |
+
+Copy **`SKILL.md`**, **`references/`**, **`examples/`**, and **`assets/`** directly into that folder. Keep them together so the relative links work. The entry point should be `cmotion/SKILL.md`, with no extra ZIP folder in between.
+
+Open a fresh session in your project. Type the invocation above followed by this request.
+
+> Find the character-by-character animation guide and open one matching GIF. Tell me which files you used.
+
+The response should identify the [kinetic typography module](references/techniques/kinetic-typography.md) and a GIF in [assets/studies](assets/studies). If the agent cannot find them, check the [project setup guide](SKILL.md#12-packaging-and-host-integration).
 
 ## 08. Project structure
 
@@ -265,6 +311,10 @@ The library currently isolates one motion decision at a time. The proposed next 
 3. **Automate library checks.** Check relative links, flag missing GIF or PNG partners, and verify that each gallery lists every study before publishing updates.
 
 ## 10. Use of AI
+
+<p align="center">
+  <img src="assets/panels/use-of-ai.gif" alt="A metallic four-point star rotates as three lights orbit it." width="900" />
+</p>
 
 **During development**, ChatGPT helped organize the skill by splitting the original document into 24 reference modules and editing the documentation. It also helped write the animation code for the motion studies and create the artwork and animated banners in this README.
 
