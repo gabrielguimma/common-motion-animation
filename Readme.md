@@ -16,7 +16,9 @@
   />
 </p>
 
-**Common Motion Animations** is an open-source skill that helps Claude Code and OpenAI Codex create motion graphics for video. It pairs code with **over 1,000 visual references** to show how to time a title to speech, control acceleration, and connect shots.
+**Common Motion Animations** is an open-source skill for creating motion graphics with Claude Code and OpenAI Codex. Use it to turn a brief into a timed sequence, write animation code, and review the result. The library includes **over 1,000 visual references** for typography, transitions, camera moves, and more.
+
+[Install the skill](#07-installation) or [browse the studies](examples/README.md) directly on GitHub.
 
 ## 02. Using the library
 
@@ -24,15 +26,17 @@
   <img src="assets/panels/library.gif" alt="The library groups 24 modules into six principles, eleven technique families and seven implementation guides." width="900" />
 </p>
 
-Start with [SKILL.md](SKILL.md) and choose the question you want to answer. For a title like **PULSE** in [How it works](#06-how-it-works), you can follow one idea through three parts of the library.
+Start with the effect you want the viewer to notice. If a title feels rushed, for example, the letters might be moving too quickly, or the last letter might arrive too late. The library lets you test those possibilities separately.
 
-| Question | Where to look | What to try |
+| Question | Where to look | What to compare |
 | --- | --- | --- |
-| How should the letters move? | [Principles](SKILL.md#3-shared-principles) | Compare [easing curves](#04-easing-curves) over the same distance. Pick one that lets the letters settle before the reading hold. |
-| How should the word appear? | [Techniques](SKILL.md#4-motion-design-techniques) | Compare [five character-by-character reveals](examples/type.md#character-by-character-animation). Watch how the delay between letters changes the rhythm. |
-| How do I build it? | [Implementation](references/implementation) | Use the [frame timing guide](references/implementation/timebase.md) to turn the chosen delay into keyframes at your delivery rate. |
+| How should each letter move? | [Shared principles](SKILL.md#3-shared-principles) | In the [easing panel](#04-easing-curves), compare **Out** and **In**. Both take two seconds, but they reach the halfway point at different times. |
+| When should each letter start? | [Animation techniques](SKILL.md#4-motion-design-techniques) | Open the [five character reveals](examples/type.md#character-by-character-animation). Compare the delay between letters and watch when the full word becomes readable. |
+| How much time is left to read? | [Frame timing](references/implementation/timebase.md) | Count from the last letter’s arrival to the start of the exit. The [PULSE example](#06-how-it-works) gives the viewer 60 frames at 25 fps. |
 
-Browse the [12 galleries](examples/README.md) for all 500 studies. Play a GIF to judge the rhythm, then open its paired PNG to compare four frames.
+**Try a comparison.** Play [study 101](assets/studies/101-character-by-character-animation-1.gif) and [study 105](assets/studies/105-character-by-character-animation-5.gif), then compare their [annotated frames](examples/type.md#character-by-character-animation). Both clips last two seconds. Which one gives you more time to read the whole word?
+
+The [12 galleries](examples/README.md) cover 100 topics with five variations each. To work with an agent, give it the study number, the change you want, and your target frame rate. For example, ask it to adapt study 101 to a five-letter title at 25 fps while keeping the full word visible for 2.4 seconds.
 
 ## 03. Animation techniques
 
@@ -40,14 +44,14 @@ Browse the [12 galleries](examples/README.md) for all 500 studies. Play a GIF to
   <img src="assets/panels/techniques.gif" alt="Animated overview of all 11 technique families, from movement and typography to data graphics and looping." width="900" />
 </p>
 
-An animation technique defines what changes in a shot. A mask reveals part of a title, a camera move changes the viewpoint, and a transition connects two shots. Use the [technique selector](SKILL.md#412-technique-selection-and-failure-modes) to choose an approach for your scene.
+Choose a technique based on what the shot needs to communicate. A mask can reveal a title, a camera move can shift attention to a detail, and a match cut can connect two scenes through a shared shape.
 
-**Explore all 89 techniques.** Open a family to compare its studies side by side. Select a technique name for its individual GIF, or follow the guide for instructions.
+Explore **89 techniques across 11 families**. Open a family to compare examples side by side, then select a technique name to play its GIF. If several approaches could work, the [technique selector](SKILL.md#412-technique-selection-and-failure-modes) explains what to check before choosing one.
 
 <details>
 <summary><strong>01 · Movement &amp; transforms</strong> · 8 techniques</summary>
 
-Watch the orange pivot stay still as the shape scales. In the follow-through study, the last joint keeps moving after the first one stops.
+Watch the shape grow around the fixed orange pivot. In the follow-through study, notice how the last joint keeps moving after the first stops.
 
 [Technical guide](references/techniques/movement.md) · [All 40 studies and frame breakdowns](examples/movement.md)
 
@@ -62,7 +66,7 @@ Watch the orange pivot stay still as the shape scales. In the follow-through stu
 <details>
 <summary><strong>02 · Kinetic typography</strong> · 8 techniques</summary>
 
-Compare revealing a line by character, word, or phrase. Check how much time remains to read it after the last word appears.
+Compare reveals by character, word, and line. Notice how each choice affects the time left to read the complete title.
 
 [Technical guide](references/techniques/kinetic-typography.md) · [All 40 studies and frame breakdowns](examples/type.md)
 
@@ -77,7 +81,7 @@ Compare revealing a line by character, word, or phrase. Check how much time rema
 <details>
 <summary><strong>03 · Shapes &amp; paths</strong> · 8 techniques</summary>
 
-Trace the leading edge of a stroke, then compare it with a shape whose entire outline changes.
+Watch a stroke travel along a fixed path. Then compare it with a morph, where the path itself changes shape.
 
 [Technical guide](references/techniques/shape-animation.md) · [All 40 studies and frame breakdowns](examples/shapes.md)
 
@@ -92,7 +96,7 @@ Trace the leading edge of a stroke, then compare it with a shape whose entire ou
 <details>
 <summary><strong>04 · Masks &amp; reveals</strong> · 8 techniques</summary>
 
-Watch which parts of the second image become visible as the mask moves. Compare a hard wipe with a gradual change in transparency.
+Compare the sharp boundary of a wipe with a soft matte that reveals the next image gradually.
 
 [Technical guide](references/techniques/masking.md) · [All 40 studies and frame breakdowns](examples/masks.md)
 
@@ -107,7 +111,7 @@ Watch which parts of the second image become visible as the mask moves. Compare 
 <details>
 <summary><strong>05 · Transitions</strong> · 10 techniques</summary>
 
-Follow the subject across the cut. A match cut keeps its position, while a whip pan uses rapid sideways movement to connect the shots.
+Follow the circle across the match cut. In the whip pan, watch how a rapid sideways move carries your eye into the next shot.
 
 [Technical guide](references/techniques/transitions.md) · [All 50 studies and frame breakdowns](examples/transitions.md)
 
@@ -122,7 +126,7 @@ Follow the subject across the cut. A match cut keeps its position, while a whip 
 <details>
 <summary><strong>06 · Camera &amp; depth</strong> · 9 techniques</summary>
 
-Compare a zoom with a dolly move. Watch how the distance between foreground and background shapes appears to change.
+Compare the size of a foreground shape with one in the distance. A zoom magnifies both by the same factor. A dolly changes their relative size as the camera moves.
 
 [Technical guide](references/techniques/camera.md) · [All 45 studies and frame breakdowns](examples/camera.md)
 
@@ -137,7 +141,7 @@ Compare a zoom with a dolly move. Watch how the distance between foreground and 
 <details>
 <summary><strong>07 · Particles &amp; procedural motion</strong> · 8 techniques</summary>
 
-Follow a single particle from emission to the end of its trail. Compare that path with the repeated motion of a procedural wave.
+Track one particle as it leaves the emitter. Then watch how a trail records earlier positions and how a repeating wave coordinates many points.
 
 [Technical guide](references/techniques/particles.md) · [All 40 studies and frame breakdowns](examples/particles.md)
 
@@ -152,7 +156,7 @@ Follow a single particle from emission to the end of its trail. Compare that pat
 <details>
 <summary><strong>08 · 3D motion</strong> · 8 techniques</summary>
 
-Compare rotating an object with moving the camera around it. Then watch how a moving highlight changes the apparent surface of a sphere.
+Compare a rotating cube with an orbiting camera. In the lighting study, follow the highlight across the sphere to see how it conveys depth.
 
 [Technical guide](references/techniques/3d-motion.md) · [All 40 studies and frame breakdowns](examples/spatial.md)
 
@@ -167,7 +171,7 @@ Compare rotating an object with moving the camera around it. Then watch how a mo
 <details>
 <summary><strong>09 · Effects &amp; compositing</strong> · 8 techniques</summary>
 
-Look at the edges of the letters. Chromatic aberration separates the color channels, while bloom spreads light around bright areas.
+Look closely at the letter edges. Chromatic aberration separates the color channels there, while bloom spreads light beyond each bright stroke.
 
 [Technical guide](references/techniques/visual-effects.md) · [All 40 studies and frame breakdowns](examples/effects.md)
 
@@ -182,7 +186,7 @@ Look at the edges of the letters. Chromatic aberration separates the color chann
 <details>
 <summary><strong>10 · Data visualization</strong> · 8 techniques</summary>
 
-Check the baseline, labels, and final values as the chart builds. Compare a simultaneous reveal with a staggered one.
+Compare bars that rise together with bars that appear in sequence. Check the baseline and the final values before drawing conclusions from their heights.
 
 [Technical guide](references/techniques/data-visualization.md) · [All 40 studies and frame breakdowns](examples/data.md)
 
@@ -197,7 +201,7 @@ Check the baseline, labels, and final values as the chart builds. Compare a simu
 <details>
 <summary><strong>11 · Loops &amp; repetition</strong> · 6 techniques</summary>
 
-Track one point across the loop boundary. Compare continuous rotation with a ping-pong move that reverses direction.
+Follow one point from the last frame into the first. Compare a continuous rotation with a ping-pong loop that reverses direction at each end.
 
 [Technical guide](references/techniques/looping.md) · [All 30 studies and frame breakdowns](examples/loops.md)
 
@@ -215,21 +219,21 @@ Track one point across the loop boundary. Compare continuous rotation with a pin
   <img src="assets/panels/easing.gif" alt="Seven cubic Bézier presets compared with linear motion over two seconds. Overshoot Out passes the target, while Anticipate starts by moving backward." width="900" />
 </p>
 
-Easing controls **how fast a movement unfolds**. Read each graph from left to right for time and from bottom to top for progress. A steeper curve means faster movement. The white dot follows the curve, and the sphere below shows the resulting position.
+An easing curve maps elapsed time to **progress**. Read time from left to right and progress from bottom to top. The white dot traces the curve. The sphere below shows what that timing looks like in motion.
 
-Every sphere has the same start and end points and **two seconds** to move. **Linear** is the constant-speed reference. Watch **Anticipate** move backward at the start and **Overshoot Out** pass the finish before settling.
+Every sphere has **two seconds** to cover the same distance. Use **Linear** as the constant-speed reference. A steeper slope means faster movement, a flat section means little or no movement, and a downward slope means the sphere moves backward.
 
 | Preset GIF | What to watch | Variations |
 | --- | --- | --- |
-| [Out](assets/studies/001-out-1.gif) | Quick departure followed by a smooth settle. | [5 studies](examples/principles.md#out) |
-| [In](assets/studies/006-in-1.gif) | Gradual start followed by acceleration. | [5 studies](examples/principles.md#in) |
-| [In Out Quart-like](assets/studies/011-in-out-quart-like-1.gif) | Controlled acceleration and deceleration. | [5 studies](examples/principles.md#in-out-quart-like) |
-| [Out Quart](assets/studies/016-out-quart-1.gif) | Strong initial movement with a long settle. | [5 studies](examples/principles.md#out-quart) |
-| [Overshoot Out](assets/studies/021-overshoot-out-1.gif) | Progress briefly exceeds the destination before settling. | [5 studies](examples/principles.md#overshoot-out) |
-| [Snappy Out](assets/studies/026-snappy-out-1.gif) | Fast, concise graphic entrance. | [5 studies](examples/principles.md#snappy-out) |
-| [Anticipate](assets/studies/031-anticipate-1.gif) | Brief reverse progress before the main movement. | [5 studies](examples/principles.md#anticipate) |
+| [Out](assets/studies/001-out-1.gif) | Starts quickly and slows as it approaches the target. | [5 studies](examples/principles.md#out) |
+| [In](assets/studies/006-in-1.gif) | Starts slowly and accelerates toward the finish. | [5 studies](examples/principles.md#in) |
+| [In Out Quart-like](assets/studies/011-in-out-quart-like-1.gif) | Moves gently at both ends and quickly through the middle. | [5 studies](examples/principles.md#in-out-quart-like) |
+| [Out Quart](assets/studies/016-out-quart-1.gif) | Covers most of the distance early, then eases into place. | [5 studies](examples/principles.md#out-quart) |
+| [Overshoot Out](assets/studies/021-overshoot-out-1.gif) | Passes the target by about 8.7% before settling. | [5 studies](examples/principles.md#overshoot-out) |
+| [Snappy Out](assets/studies/026-snappy-out-1.gif) | Reaches the target area quickly, leaving only a small adjustment. | [5 studies](examples/principles.md#snappy-out) |
+| [Anticipate](assets/studies/031-anticipate-1.gif) | Moves back about 1.9% of the travel distance before advancing. | [5 studies](examples/principles.md#anticipate) |
 
-Find the [Bézier control points and YAML presets](references/shared-principles/easing-curves.md#313-main-easing-presets), the [Swift implementation](references/shared-principles/easing-curves.md#314-swift-implementation), and the [curve evaluation method](references/implementation/interpolation.md).
+To reproduce a curve, use its [Bézier control points and YAML settings](references/shared-principles/easing-curves.md#313-main-easing-presets). See the [Swift implementation](references/shared-principles/easing-curves.md#314-swift-implementation) and the [curve evaluation method](references/implementation/interpolation.md).
 
 ## 05. Visual demonstrations
 
@@ -240,17 +244,19 @@ Find the [Bézier control points and YAML presets](references/shared-principles/
   <img src="assets/panels/workflow.gif" alt="PULSE rises into view one letter at a time, holds, then exits upward. A playhead tracks all 100 frames." width="900" />
 </p>
 
-The [workflow](SKILL.md#6-execution-workflow) turns a brief into a shot plan, then guides the agent through implementation and review. Try this brief with the skill enabled.
+The [workflow](SKILL.md#6-execution-workflow) starts with a brief. The agent identifies what needs to move, maps each action to frames, and writes code for the chosen renderer. Here’s the brief behind **PULSE**.
 
-> Animate the word PULSE in four seconds at 25 fps. Bring the letters up from below, two frames apart. Keep the full word still for 2.4 seconds, then move the letters off the top in the same order.
+> Animate PULSE over four seconds at 25 fps. Raise each letter into place over 12 frames, starting the next letter two frames later. Keep the full word still for 2.4 seconds. Then move the letters up and out in the same order.
 
-| Phase | Frames at 25 fps | What to check |
+This four-second shot contains **100 frames** at 25 fps, numbered 0 through 99. The five letters start at frames 0, 2, 4, 6, and 8. The last letter takes 12 frames to arrive, so the full word is in place at frame 20.
+
+| Phase | Frames, inclusive | What to check |
 | --- | --- | --- |
-| Enter | 00–19 | Start a new letter every two frames. Give each letter 12 frames to arrive. |
-| Hold | 20–79 | Keep all five letters on the same baseline for 60 frames. |
-| Exit | 80–99 | Repeat the two-frame stagger and clear the title before the loop restarts. |
+| Enter | 00–19 | Each letter starts two frames after the previous one. |
+| Hold | 20–79 | All five letters stay on the baseline for 60 frames. |
+| Exit | 80–99 | The letters leave in the same order, and the last one clears the frame before the loop restarts. |
 
-Play the shot at normal speed, then inspect frames **20**, **79**, and **99** for readability and clipping. Use the [final technical audit](SKILL.md#84-final-technical-audit) before export.
+Watch the render at normal speed first. Then inspect frames **20** and **79** to check the reading time, and frame **99** to check the exit. Use the [technical checklist](SKILL.md#84-final-technical-audit) before exporting.
 
 ## 07. Installation
 
@@ -258,20 +264,41 @@ Play the shot at normal speed, then inspect frames **20**, **79**, and **99** fo
   <img src="assets/panels/installation.gif" alt="SKILL.md and the references, examples and assets folders go together inside cmotion/." width="900" />
 </p>
 
-[Download the repository ZIP](https://github.com/gabrielguimma/common-motion-animation-/archive/refs/heads/main.zip) and extract it. For a project installation, create the folder for your coding agent at the root of the project where you want to use the skill.
+### Get a local copy
 
-| Agent | Destination folder | Invoke with |
+If you already have the source files, skip to [project setup](#set-up-your-project). Otherwise, [download and extract the ZIP](https://github.com/gabrielguimma/common-motion-animation-/archive/refs/heads/main.zip) or run **one** of these commands from a folder outside your video project. Each command creates a local folder named `cmotion-source`.
+
+| Method | Command |
+| --- | --- |
+| Local Git repository | `git clone "/path/to/local/repository" cmotion-source` |
+| HTTPS | `git clone https://github.com/gabrielguimma/common-motion-animation-.git cmotion-source` |
+| SSH with a GitHub key | `git clone git@github.com:gabrielguimma/common-motion-animation-.git cmotion-source` |
+| [GitHub CLI](https://cli.github.com/manual/gh_repo_clone) | `gh repo clone gabrielguimma/common-motion-animation- cmotion-source` |
+
+For a local clone, replace `/path/to/local/repository` with the path to an existing Git checkout. A clone includes committed changes only. To use uncommitted edits, copy the working files directly.
+
+The final hyphen in `common-motion-animation-` is part of the repository name. For SSH, [set up your GitHub key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh) first.
+
+### Set up your project
+
+Create the folder for your agent at the root of the project where you’ll make the video. Copy `SKILL.md`, `references/`, `examples/`, and `assets/` directly into it. Keep the three folders alongside `SKILL.md` so links to guides and examples work locally.
+
+| Agent | Entry point in your project | Invoke with |
 | --- | --- | --- |
-| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/cmotion/` | `/cmotion` |
-| [OpenAI Codex](https://learn.chatgpt.com/docs/build-skills) | `.agents/skills/cmotion/` | `$cmotion` |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/cmotion/SKILL.md` | `/cmotion` |
+| [OpenAI Codex](https://learn.chatgpt.com/docs/build-skills) | `.agents/skills/cmotion/SKILL.md` | `$cmotion` |
 
-Copy **`SKILL.md`**, **`references/`**, **`examples/`**, and **`assets/`** directly into that folder. Keep them together so the relative links work. The entry point should be `cmotion/SKILL.md`, with no extra ZIP folder in between.
+You can also ask your coding agent to install the skill. Give it access to both folders and adjust the source path and agent name below. To have it fetch the files first, include one of the clone commands above.
 
-Open a fresh session in your project. Type the invocation above followed by this request.
+> Install Common Motion Animations from `/path/to/cmotion-source` in this project for Codex. Copy the entry point and its three supporting folders into the project’s skill directory. Preserve any existing edits and report the path to the installed SKILL.md.
 
-> Find the character-by-character animation guide and open one matching GIF. Tell me which files you used.
+### Verify the installation
 
-The response should identify the [kinetic typography module](references/techniques/kinetic-typography.md) and a GIF in [assets/studies](assets/studies). If the agent cannot find them, check the [project setup guide](SKILL.md#12-packaging-and-host-integration).
+Open a fresh session in the video project. Start your prompt with `/cmotion` in Claude Code or `$cmotion` in Codex, then ask the agent to locate the character-by-character guide and study 101.
+
+Check that it finds the [kinetic typography guide](references/techniques/kinetic-typography.md#422-character-by-character-animation) and [study 101](assets/studies/101-character-by-character-animation-1.gif) inside the installed folder. If either is missing, check for an extra folder between `cmotion/` and `SKILL.md`. See [packaging and host integration](SKILL.md#12-packaging-and-host-integration) for more details.
+
+To update a cloned copy, run `git pull --ff-only` inside `cmotion-source`. For a ZIP installation, download a fresh archive. Review any local edits before copying the updated files into your project.
 
 ## 08. Project structure
 
@@ -283,16 +310,19 @@ The response should identify the [kinetic typography module](references/techniqu
   />
 </p>
 
-Start with [SKILL.md](SKILL.md) and follow the links for the shot you want to make. For a title that appears from behind a mask, read [Text Reveal](references/techniques/kinetic-typography.md#421-text-reveal), then compare the [five variations](examples/type.md#text-reveal). Play the GIFs to judge the pace and open the PNGs to check when each letter becomes visible.
+[SKILL.md](SKILL.md) is the entry point for the whole library. It links to **24 reference modules** across three folders. The modules explain how to make a shot, the galleries compare variations, and the assets contain the media you see on screen.
 
-| Location | What you'll find |
-| --- | --- |
-| [SKILL.md](SKILL.md) | The workflow for interpreting a brief, choosing modules, and reviewing a render. |
-| [references/shared-principles](references/shared-principles) | Six guides on easing, timing and spacing, anticipation, overshoot, motion blur, and composition. |
-| [references/techniques](references/techniques) | 89 techniques grouped into 11 families, each with practical checks for the shot. |
-| [references/implementation](references/implementation) | YAML and Swift examples plus five guides covering frame rates, interpolation, coordinates, audio synchronization, and rendering. |
-| [examples](examples/README.md) | 12 galleries for comparing different treatments of the same motion. |
-| [assets](assets) | The [GIF and PNG pairs](assets/studies), original visual references, and [project artwork](assets/logo). |
+| Location | Contents | Typical task |
+| --- | --- | --- |
+| [SKILL.md](SKILL.md) | Workflow and review checklist | Turn a brief into a shot plan or inspect a render. |
+| [references/shared-principles/](references/shared-principles) | 6 principles | Adjust timing, easing, anticipation, overshoot, motion blur, or composition. |
+| [references/techniques/](references/techniques) | 11 families covering 89 techniques | Choose how to animate a title, move a camera, or connect shots. |
+| [references/implementation/](references/implementation) | 7 guides, including YAML and Swift examples | Translate a design into frames, coordinates, audio cues, and code. |
+| [examples/](examples/README.md) | 12 galleries with 500 studies | Compare five variations of the same technique or principle. |
+| [assets/studies/](assets/studies) | 500 GIF and PNG pairs | Play a study or inspect four annotated frames. |
+| [assets/](assets) | Original references, [animated panels](assets/panels), and [brand artwork](assets/logo) | Locate the media used in the guides and this README. |
+
+**Follow a study through the repository.** For a title that appears from behind a mask, start with [Text Reveal](references/techniques/kinetic-typography.md#421-text-reveal), then compare the [five variations](examples/type.md#text-reveal). Study 096 pairs a [left-to-right reveal](assets/studies/096-text-reveal-1.gif) with a [four-frame breakdown](assets/studies/096-text-reveal-1.png). The shared number makes the two files easy to find locally.
 
 ## 09. Roadmap
 
@@ -304,11 +334,11 @@ Start with [SKILL.md](SKILL.md) and follow the links for the shot you want to ma
   />
 </p>
 
-The library currently isolates one motion decision at a time. The proposed next steps focus on combining those decisions in complete shots and making the results easier to reproduce.
+The next proposed additions build on the [PULSE walkthrough](#06-how-it-works). The goal is to show how individual techniques work together in a finished shot.
 
-1. **Build a complete shot.** Walk through a five-second title sequence from the initial brief to the final render. Show where the voice cue lands, how long the title stays readable, and when the transition begins.
-2. **Compare frame rates.** Render the same sequence at 24, 30, and 60 fps. Include a timing sheet so readers can match each cue to a frame at their delivery rate.
-3. **Automate library checks.** Check relative links, flag missing GIF or PNG partners, and verify that each gallery lists every study before publishing updates.
+1. **Produce a narrated title sequence.** Publish a five-second example with the brief, voice cues, animation code, and final render. Mark where the title becomes readable and where the next shot begins.
+2. **Compare frame rates.** Render that sequence at 24, 30, and 60 fps. Publish a timing sheet that maps the same audio cues to frames in each version.
+3. **Automate library checks.** Check internal links, flag missing GIF or PNG files, and verify that each study appears in its gallery before publishing an update.
 
 ## 10. Use of AI
 
@@ -316,8 +346,10 @@ The library currently isolates one motion decision at a time. The proposed next 
   <img src="assets/panels/use-of-ai.gif" alt="A metallic four-point star rotates as three lights orbit it." width="900" />
 </p>
 
-**During development**, ChatGPT helped organize the skill by splitting the original document into 24 reference modules and editing the documentation. It also helped write the animation code for the motion studies and create the artwork and animated banners in this README.
+**How we built the library.** ChatGPT helped divide the original document into 24 reference modules, edit the documentation, write animation code for the motion studies, and create the artwork and animated banners in this README.
 
-**When you use the skill**, Claude Code or OpenAI Codex can turn a brief into a shot plan and write animation code for your chosen tools. For a narrated title, ask the agent to mark the first spoken word, the frame where the full title becomes readable, and the start of the exit. Play the rendered shot with sound to check those decisions before export.
+**How to use AI in your own projects.** Give Claude Code or OpenAI Codex the brief, the assets you have, and the tools you want to use. Ask for a shot plan, animation code, or a rendered preview if a renderer is available.
+
+For a narrated title, ask the agent to mark the first spoken word, the moment the entire title becomes readable, and the start of the exit. Play the result with sound to judge the timing. Have the agent report which frames it inspected and which details still need a visual check.
 
 ## 11. License
