@@ -18,6 +18,8 @@
 
 **Common Motion Animations** is an open-source skill for creating motion graphics with Claude Code and OpenAI Codex. Use it to turn a brief into a timed sequence, write animation code, and review the result. The library includes **over 1,000 visual references** for typography, transitions, camera moves, and more.
 
+I wrote the original documentation and handpicked the initial visual references. See [Use of AI](#10-use-of-ai) for how ChatGPT and Codex helped me organize the guides, generate GIFs, and test the rendering tools.
+
 [Install the skill](#07-installation) or [browse the studies](examples/README.md) directly on GitHub.
 
 ## 02. Using the library
