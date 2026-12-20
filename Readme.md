@@ -372,7 +372,7 @@ In 2027, we plan to extend Common Motion Animations from a reference library int
   <img src="assets/panels/use-of-ai.gif" alt="A metallic four-point star rotates as three lights orbit it." width="900" />
 </p>
 
-I handpicked the original visual references and collected the animation code examples myself. ChatGPT and [OpenAI Codex](https://github.com/codex) helped me adapt that code, edit the original 1,853-line `SKILL.md`, and organize it into 24 modules. With their help, I developed and tested the [Python study generator](tools/studies.py) and the [C++ easing panel](tools/easing.cpp), created 500 additional GIFs, and embedded them in the documentation. I also used both tools to design the animated banners and artwork for this README.
+I wrote all the original documentation in the skill directory, handpicked the visual references, and collected the animation code examples. For the writing, I used ChatGPT and [OpenAI Codex](https://github.com/codex) only to condense my text. They also helped me organize the original 1,853-line `SKILL.md` into 24 modules, adapt the code examples, and develop and test the [Python study generator](tools/studies.py) and [C++ easing panel](tools/easing.cpp). With their help, I created 500 additional GIFs, embedded them in the documentation, and designed the animated banners and artwork for this README.
 
 ## 11. License
 
