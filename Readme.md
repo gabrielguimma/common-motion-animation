@@ -342,6 +342,7 @@ To update a cloned copy, run `git pull --ff-only` inside `cmotion-source`. For a
 | [examples/](examples/README.md) | 12 galleries with 500 studies | Compare five variations of the same technique or principle. |
 | [assets/studies/](assets/studies) | 500 GIF and PNG pairs | Play a study or inspect four annotated frames. |
 | [assets/](assets) | Original references, [animated panels](assets/panels), and [brand artwork](assets/logo) | Locate the media used in the guides and this README. |
+| [tools/](tools/README.md) | Optional Python and C++ renderers | Rebuild the study GIFs, annotated PNGs, and easing panel. |
 
 **Follow a study through the repository.** For a title that appears from behind a mask, start with [Text Reveal](references/techniques/kinetic-typography.md#421-text-reveal), then compare the [five variations](examples/type.md#text-reveal). Study 096 pairs a [left-to-right reveal](assets/studies/096-text-reveal-1.gif) with a [four-frame breakdown](assets/studies/096-text-reveal-1.png). The shared number makes the two files easy to find locally.
 
@@ -378,3 +379,9 @@ In 2027, we plan to extend Common Motion Animations from a reference library int
 For a narrated title, ask the agent to mark the first spoken word, the moment the entire title becomes readable, and the start of the exit. Play the result with sound to judge the timing. Have the agent report which frames it inspected and which details still need a visual check.
 
 ## 11. License
+
+Copyright © 2026 Gabriel Santos (@gabrielguimma).
+
+The [MIT License](LICENSE) covers the source code and documentation, including code examples in the guides. You may use, modify, and distribute them commercially. Keep the copyright and permission notices with copies or substantial portions of the licensed material.
+
+**Media are excluded from the MIT license.** This includes GIFs, PNGs, videos, logos, and other artwork in `assets/` or embedded in the documentation. For reuse beyond what applicable law or a separate license allows, obtain permission from the relevant rights holder.
