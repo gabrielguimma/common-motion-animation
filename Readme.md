@@ -1,34 +1,22 @@
-<p align="center">
+<h1 align="center">
   <img
-    src="assets/logo/Common-Motion-Animations-Card.gif"
+    src="assets/logo/Common-Motion-Animations-Intro.gif"
     alt="Common Motion Animations"
-    width="700"
+    width="900"
   />
-</p>
+</h1>
 
-<h1 align="center">Common Motion Animations</h1>
+## 01. Overview
 
-<p align="center">
-  An open-source motion graphics skill for AI coding agents.
-</p>
-
-<p align="center">
-  <em>Bringing motion design principles and animation techniques into AI-assisted video creation.</em>
-</p>
-
-# 01. Overview
-
-Common Motion Animations is an open-source skill designed to help AI coding agents plan, structure, and implement motion graphics for video production. The project provides a centralized knowledge base of animation principles, motion design techniques, implementation guidelines, and structured examples. Its purpose is to make animation workflows more consistent, technically grounded, and easier to reproduce across different projects. Designed for Claude Code and OpenAI Codex, the skill provides agents with specialized guidance for creating and coordinating animated elements, transitions, visual effects, kinetic typography, camera movements, and other motion graphics techniques. Rather than functioning as a rendering engine, Common Motion Animations acts as a technical reference and instruction layer that guides agents through animation planning and implementation using appropriate tools, programming languages, and rendering workflows. The project aims to establish a reusable foundation for AI-assisted motion design, combining animation theory with practical implementation.
+**Common Motion Animations** is an open-source skill that helps Claude Code and OpenAI Codex create motion graphics for video. Visual examples and code show agents how to sync text with speech, control how objects accelerate, and transition between shots.
 
 <p align="center">
   <img
-    src="assets/logo/Common-Motion-Animations-banner-EN.png"
-    alt="Common Motion Animations"
-    width="800"
+    src="assets/logo/Common-Motion-Animations-Depth.gif"
+    alt="A blue and violet 3D knot speeds up and slows down as a dot traces an easing curve."
+    width="900"
   />
 </p>
-
-[Open the skill and module index](SKILL.md) · [Explore the motion studies](examples/README.md)
 
 ## 02. Using the library
 
