@@ -374,6 +374,8 @@ In 2027, we plan to extend Common Motion Animations from a reference library int
 
 **How we built the library.** ChatGPT helped divide the original document into 24 reference modules, edit the documentation, write animation code for the motion studies, and create the artwork and animated banners in this README.
 
+[OpenAI Codex](https://github.com/codex) helped implement and test the [Python study generator](tools/studies.py) and the [C++ easing panel](tools/easing.cpp). Follow the [rendering instructions](tools/README.md) to rebuild the examples locally and compare them with the published GIFs and frame breakdowns.
+
 **How to use AI in your own projects.** Give Claude Code or OpenAI Codex the brief, the assets you have, and the tools you want to use. Ask for a shot plan, animation code, or a rendered preview if a renderer is available.
 
 For a narrated title, ask the agent to mark the first spoken word, the moment the entire title becomes readable, and the start of the exit. Play the result with sound to judge the timing. Have the agent report which frames it inspected and which details still need a visual check.
