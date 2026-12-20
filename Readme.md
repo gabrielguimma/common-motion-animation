@@ -28,17 +28,19 @@ Common Motion Animations is an open-source skill designed to help AI coding agen
   />
 </p>
 
+[Open the complete skill](SKILL.md) · [Explore the motion studies](examples/README.md)
+
 02. Features
 
-03. Animation Techniques
+03. [Animation Techniques](SKILL.md#4-motion-design-techniques)
 
-04. Easing Curves
+04. [Easing Curves](SKILL.md#31-easing-curves)
 
-05. Visual Demonstrations
+05. [Visual Demonstrations](examples/README.md) · 500 GIFs and 500 annotated stills
 
-06. How It Works
+06. [How It Works](SKILL.md#6-execution-workflow)
 
-07. Installation
+07. [Installation](SKILL.md#12-packaging-and-host-integration)
 
 08. Project Structure
 
