@@ -54,8 +54,8 @@ Copy the entry point and the three folders below into the same `cmotion/` direct
 
 <p align="center">
   <img
-    src="assets/logo/Common-Motion-Animations-Project-Structure.png"
-    alt="Three glass layers with a Bézier curve on the top layer."
+    src="assets/logo/Common-Motion-Animations-Project-Structure.gif"
+    alt="A light follows a Bézier curve and travels down three glass layers."
     width="900"
   />
 </p>
@@ -75,8 +75,8 @@ Start with [SKILL.md](SKILL.md) and follow the links for the shot you want to ma
 
 <p align="center">
   <img
-    src="assets/logo/Common-Motion-Animations-Roadmap.png"
-    alt="Three glass keyframes along a curved motion path."
+    src="assets/logo/Common-Motion-Animations-Roadmap.gif"
+    alt="A light travels along a curved path, illuminating three glass keyframes in sequence."
     width="900"
   />
 </p>
@@ -89,7 +89,7 @@ The library currently isolates one motion decision at a time. The proposed next 
 
 ## 10. Use of AI
 
-**During development**, AI assisted with organizing the reference modules, editing documentation, writing code to generate motion studies, and creating the artwork in this README.
+**During development**, ChatGPT helped organize the skill by splitting the original document into 24 reference modules and editing the documentation. It also helped write the animation code for the motion studies and create the artwork and animated banners in this README.
 
 **When you use the skill**, Claude Code or OpenAI Codex can turn a brief into a shot plan and write animation code for your chosen tools. For a narrated title, ask the agent to mark the first spoken word, the frame where the full title becomes readable, and the start of the exit. Play the rendered shot with sound to check those decisions before export.
 
