@@ -237,6 +237,27 @@ To reproduce a curve, use its [Bézier control points and YAML settings](referen
 
 ## 05. Visual demonstrations
 
+<p align="center">
+  <a href="assets/panels/codex-24-modules.gif">
+    <img src="assets/panels/codex-24-modules.gif" alt="24 synchronized Codex animations in a four-column grid. The first six show motion principles, the next eleven show techniques, and the last seven show implementation details." width="900" />
+  </a>
+</p>
+
+**OpenAI Codex generated these 24 three-second animations**, one for each reference module in Common Motion Animations. All 24 start together. Follow a single panel through one loop, then compare it with its neighbor.
+
+[Open the full-size GIF](assets/panels/codex-24-modules.gif) · [Download the 60 fps MP4](https://github.com/gabrielguimma/common-motion-animation-/raw/refs/heads/main/assets/panels/codex-24-modules.mp4)
+
+Read the panels from left to right, starting at the top.
+
+| Panels | Module group | What to watch |
+| --- | --- | --- |
+| 01–06 | [Shared principles](SKILL.md#3-shared-principles) | Compare **03** and **04**. Anticipation moves away from the target before the main action. Overshoot crosses the target before settling. |
+| 07–17 | [Animation techniques](SKILL.md#4-motion-design-techniques) | In **08**, the letters of MOTION arrive separately. In **10**, a moving mask uncovers REVEAL. |
+| 18–24 | [Implementation](references/implementation) | In **20**, the marker advances in discrete steps. In **21**, the dot follows a continuous interpolation curve. |
+
+**Try it in Codex.** After [installing the skill](#07-installation), use `$cmotion` to explore one of the comparisons. For example, try this prompt.
+
+> $cmotion Create two three-second animations of the same marker moving toward a target. Use anticipation in the first and overshoot in the second. Keep the start position, target, and duration identical. Export both as looping GIFs and list the reference modules you used.
 
 ## 06. How it works
 
