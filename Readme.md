@@ -20,15 +20,6 @@
 
 ## 02. Using the library
 
-Start with [SKILL.md](SKILL.md). The **cmotion** skill has one entry point and 24 reference modules. Use the section numbers to move between a production decision and its technical details.
-
-| Goal | Read first | Follow up |
-| --- | --- | --- |
-| Shape the movement | [6 shared principles](SKILL.md#3-shared-principles) | [Easing presets](references/shared-principles/easing-curves.md#313-main-easing-presets) |
-| Design a shot | [11 technique families](SKILL.md#4-motion-design-techniques) | [Selection and failure modes](SKILL.md#412-technique-selection-and-failure-modes) |
-| Implement or debug | [2 code modules](SKILL.md#7-processing--implementation) | [5 technical modules](SKILL.md#11-advanced-technical-specification) |
-
-For a title synchronized to speech, begin with [kinetic typography](references/techniques/kinetic-typography.md), map the [audio cues](references/implementation/typography-audio.md) and inspect the [five synchronization studies](examples/type.md#kinetic-typography-synchronization).
 
 ## 03. Animation techniques
 
