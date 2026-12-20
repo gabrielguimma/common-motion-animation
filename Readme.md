@@ -229,15 +229,12 @@ Find the [Bézier control points and YAML presets](references/shared-principles/
 
 ## 05. Visual demonstrations
 
-[Browse 12 galleries](examples/README.md) covering 100 topics. Five variations per topic make up **500 motion studies**. Each study pairs a GIF with a PNG showing four annotated frames. Together with 49 original references, that brings the library to **1,049 visual references**.
 
 ## 06. How it works
 
-The [execution workflow](SKILL.md#6-execution-workflow) turns a brief into timed shots. The [technical audit](SKILL.md#84-final-technical-audit) checks the result against the requested output.
 
 ## 07. Installation
 
-Copy the entry point and the three folders below into the same `cmotion/` directory. Follow [host setup](SKILL.md#12-packaging-and-host-integration) for the destination. In a clean session, ask the agent to name the module and study it would use for a five-second title reveal.
 
 ## 08. Project structure
 
