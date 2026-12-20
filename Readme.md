@@ -8,7 +8,7 @@
 
 ## 01. Overview
 
-**Common Motion Animations** is an open-source skill that helps Claude Code and OpenAI Codex create motion graphics for video. Visual examples and code show agents how to sync text with speech, control how objects accelerate, and transition between shots.
+**Common Motion Animations** is an open-source skill that helps Claude Code and OpenAI Codex create motion graphics for video. It pairs code with **over 1,000 visual references** to show how to time a title to speech, control acceleration, and connect shots.
 
 <p align="center">
   <img
@@ -40,7 +40,7 @@ Start with the [technique selector](SKILL.md#412-technique-selection-and-failure
 
 ## 05. Visual demonstrations
 
-[Browse 12 galleries](examples/README.md) covering 100 topics. Each topic has five variations. Open the GIF for cadence and the PNG to compare four annotated frames.
+[Browse 12 galleries](examples/README.md) covering 100 topics. Five variations per topic make up **500 motion studies**. Each study pairs a GIF with a PNG showing four annotated frames. Together with 49 original references, that brings the library to **1,049 visual references**.
 
 ## 06. How it works
 
@@ -52,15 +52,45 @@ Copy the entry point and the three folders below into the same `cmotion/` direct
 
 ## 08. Project structure
 
-| Location | Purpose |
+<p align="center">
+  <img
+    src="assets/logo/Common-Motion-Animations-Project-Structure.png"
+    alt="Three glass layers with a Bézier curve on the top layer."
+    width="900"
+  />
+</p>
+
+Start with [SKILL.md](SKILL.md) and follow the links for the shot you want to make. For a title that appears from behind a mask, read [Text Reveal](references/techniques/kinetic-typography.md#421-text-reveal), then compare the [five variations](examples/type.md#text-reveal). Play the GIFs to judge the pace and open the PNGs to check when each letter becomes visible.
+
+| Location | What you'll find |
 | --- | --- |
-| [SKILL.md](SKILL.md) | Workflow, module selection, quality checks and response format |
-| [references/shared-principles](references/shared-principles) | Timing, spacing, anticipation, overshoot, motion blur and composition |
-| [references/techniques](references/techniques) | 89 techniques and study checks grouped by visual task |
-| [references/implementation](references/implementation) | YAML, Swift, sampling, curves, coordinates, typography, audio and rendering |
-| [examples](examples/README.md) | 12 galleries with five variations per topic |
-| [assets](assets) | Original references and 500 new GIF/PNG pairs |
+| [SKILL.md](SKILL.md) | The workflow for interpreting a brief, choosing modules, and reviewing a render. |
+| [references/shared-principles](references/shared-principles) | Six guides on easing, timing and spacing, anticipation, overshoot, motion blur, and composition. |
+| [references/techniques](references/techniques) | 89 techniques grouped into 11 families, each with practical checks for the shot. |
+| [references/implementation](references/implementation) | YAML and Swift examples plus five guides covering frame rates, interpolation, coordinates, audio synchronization, and rendering. |
+| [examples](examples/README.md) | 12 galleries for comparing different treatments of the same motion. |
+| [assets](assets) | The [GIF and PNG pairs](assets/studies), original visual references, and [project artwork](assets/logo). |
 
-09. Roadmap
+## 09. Roadmap
 
-10. License
+<p align="center">
+  <img
+    src="assets/logo/Common-Motion-Animations-Roadmap.png"
+    alt="Three glass keyframes along a curved motion path."
+    width="900"
+  />
+</p>
+
+The library currently isolates one motion decision at a time. The proposed next steps focus on combining those decisions in complete shots and making the results easier to reproduce.
+
+1. **Build a complete shot.** Walk through a five-second title sequence from the initial brief to the final render. Show where the voice cue lands, how long the title stays readable, and when the transition begins.
+2. **Compare frame rates.** Render the same sequence at 24, 30, and 60 fps. Include a timing sheet so readers can match each cue to a frame at their delivery rate.
+3. **Automate library checks.** Check relative links, flag missing GIF or PNG partners, and verify that each gallery lists every study before publishing updates.
+
+## 10. Use of AI
+
+**During development**, AI assisted with organizing the reference modules, editing documentation, writing code to generate motion studies, and creating the artwork in this README.
+
+**When you use the skill**, Claude Code or OpenAI Codex can turn a brief into a shot plan and write animation code for your chosen tools. For a narrated title, ask the agent to mark the first spoken word, the frame where the full title becomes readable, and the start of the exit. Play the rendered shot with sound to check those decisions before export.
+
+## 11. License
