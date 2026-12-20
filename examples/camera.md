@@ -1,6 +1,6 @@
 # Camera & Cinematic Techniques
 
-[Study index](README.md) · [Skill](../SKILL.md)
+[Study index](README.md) · [Skill](../SKILL.md) · [Camera & Cinematic Techniques](../references/techniques/camera.md)
 
 Each row pairs 2 seconds of motion with four samples. Open the strip to inspect the timestamps.
 

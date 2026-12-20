@@ -1,6 +1,6 @@
 # Movement & Transform Techniques
 
-[Study index](README.md) · [Skill](../SKILL.md)
+[Study index](README.md) · [Skill](../SKILL.md) · [Movement & Transform Techniques](../references/techniques/movement.md)
 
 Each row pairs 2 seconds of motion with four samples. Open the strip to inspect the timestamps.
 

@@ -1,6 +1,6 @@
 # Principles and easing
 
-[Study index](README.md) · [Skill](../SKILL.md)
+[Study index](README.md) · [Skill](../SKILL.md) · [Shared principles](../SKILL.md#3-shared-principles)
 
 Each row pairs 2 seconds of motion with four samples. Open the strip to inspect the timestamps.
 

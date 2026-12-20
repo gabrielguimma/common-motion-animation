@@ -1,6 +1,6 @@
 # Particle & Procedural Animation
 
-[Study index](README.md) · [Skill](../SKILL.md)
+[Study index](README.md) · [Skill](../SKILL.md) · [Particle & Procedural Animation](../references/techniques/particles.md)
 
 Each row pairs 2 seconds of motion with four samples. Open the strip to inspect the timestamps.
 

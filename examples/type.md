@@ -1,6 +1,6 @@
 # Kinetic Typography
 
-[Study index](README.md) · [Skill](../SKILL.md)
+[Study index](README.md) · [Skill](../SKILL.md) · [Kinetic Typography](../references/techniques/kinetic-typography.md)
 
 Each row pairs 2 seconds of motion with four samples. Open the strip to inspect the timestamps.
 
