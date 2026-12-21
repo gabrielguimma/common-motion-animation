@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: >-
+  If you use Common Motion Animations in your research,
+  educational activities, or creative projects,
+  please cite this software using the metadata below.
+title: "Common Motion Animations"
+type: software
+authors:
+  - family-names: "Santos"
+    given-names: "Gabriel Guimarães Lopes Cerqueira"
+    orcid: "https://orcid.org/0009-0000-1696-4072"
+version: "1.0.0"
+date-released: "2026-12-20"
+doi: "10.5281/zenodo.25469429"
+repository-code: "https://github.com/gabrielguimma/common-motion-animation"
+url: "https://gabrielguimma.github.io/common-motion-animation/"
+abstract: >-
+  Common Motion Animations is an open-source AI agent
+  skill and educational framework for motion graphics,
+  integrating 24 technical modules and over 1,000 visual
+  references to support AI-assisted animation development,
+  computational creativity, and structured learning.
+keywords:
+  - Motion Graphics
+  - Artificial Intelligence
+  - AI Agents
+  - Agent Skills
+  - Computer Animation
+  - Computational Creativity
+  - Creative Coding
+  - Motion Design
+  - Educational Technology
+  - Animation Principles
+  - Python
+  - C++

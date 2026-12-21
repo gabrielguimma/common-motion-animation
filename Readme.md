@@ -383,3 +383,21 @@ Copyright © 2026 Gabriel Santos (@gabrielguimma).
 The [MIT License](LICENSE) covers the source code and documentation, including code examples in the guides. You may use, modify, and distribute them commercially. Keep the copyright and permission notices with copies or substantial portions of the licensed material.
 
 **Media are excluded from the MIT license.** This includes GIFs, PNGs, videos, logos, and other artwork in `assets/` or embedded in the documentation. For reuse beyond what applicable law or a separate license allows, obtain permission from the relevant rights holder.
+
+## 12. Citation
+
+[![DOI 10.5281/zenodo.25469429](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25469429-5746FF)](https://doi.org/10.5281/zenodo.25469429)
+
+If Common Motion Animations informs your research, teaching, or creative work, please cite the version you used. For a specific technique or classroom exercise, include the module name or study number so readers can find the exact example.
+
+### Suggested citation for v1.0.0
+
+> Gabriel Guimarães Lopes Cerqueira Santos (2026). *Common Motion Animations: An Open-Source AI Agent Skill and Technical Guide to Motion Graphics* (Version 1.0.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25469429](https://doi.org/10.5281/zenodo.25469429)
+
+For example, a methods section could identify the reference and explain how it was used:
+
+> We used [study 101](examples/type.md#character-by-character-animation) from Common Motion Animations v1.0.0 to compare the timing of individual letter reveals while keeping the total shot duration fixed.
+
+Select **Cite this repository** on GitHub to copy an APA or BibTeX citation, or use the [CITATION.cff](CITATION.cff) file with a reference manager. The DOI above identifies [release v1.0.0](https://github.com/gabrielguimma/common-motion-animation/releases/tag/v1.0.0). For a reference to the project across all versions, use the [project DOI](https://doi.org/10.5281/zenodo.25469428).
+
+For reuse of GIFs, images, or videos, see the [media terms](#11-license).
