@@ -1,0 +1,20 @@
+# Common Motion Animations
+
+> Gabriel Santos's open-source skill for creating motion graphics for video with Claude Code and OpenAI Codex. The same library supports self-study through 500 GIFs paired with 500 frame breakdowns.
+
+## Getting started
+
+- [Website](https://gabrielguimma.github.io/common-motion-animation/): Compare easing curves and step through a kinetic typography example.
+- [Installation](https://github.com/gabrielguimma/common-motion-animation#07-installation): Copy SKILL.md, references/, examples/ and assets/ together into .claude/skills/cmotion/ for Claude Code or .agents/skills/cmotion/ for Codex.
+- [Try PULSE](https://gabrielguimma.github.io/common-motion-animation/#demo): Use /cmotion in Claude Code or $cmotion in Codex. Specify duration, frame rate and the delay between letters. Rendering requires local tools.
+
+## Documentation
+
+- [Source repository](https://github.com/gabrielguimma/common-motion-animation)
+- [Skill workflow](https://github.com/gabrielguimma/common-motion-animation/blob/main/SKILL.md)
+- [Technical modules](https://github.com/gabrielguimma/common-motion-animation/tree/main/references)
+- [Motion studies](https://github.com/gabrielguimma/common-motion-animation/tree/main/examples)
+- [Kinetic typography examples](https://github.com/gabrielguimma/common-motion-animation/blob/main/examples/type.md)
+- [Release v1.0.0](https://github.com/gabrielguimma/common-motion-animation/releases/tag/v1.0.0)
+- [Use of AI](https://github.com/gabrielguimma/common-motion-animation#10-use-of-ai)
+- [License and media](https://github.com/gabrielguimma/common-motion-animation#11-license): MIT covers code and documentation. Media are excluded.
