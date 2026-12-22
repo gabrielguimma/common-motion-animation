@@ -1,0 +1,31 @@
+name: Publish skill packages
+on:
+  push:
+    branches: [main]
+    paths: [VERSION, scripts/build_packages.py, .github/workflows/build-release.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: publish-cmotion
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install PyYAML==6.0.3
+      - run: python3 scripts/build_packages.py
+      - name: Publish new version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="v$(cat VERSION)"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "$tag already exists. Increment VERSION for a new release."
+            exit 0
+          fi
+          gh release create "$tag" dist/*.zip --target "$GITHUB_SHA" \
+            --title "Common Motion Animations $tag" \
+            --notes "Upload cmotion-lite.zip directly in Claude. For Claude Code, extract cmotion-claude-plugin.zip and run claude --plugin-dir ./path-to-extracted-plugin. For Codex, extract cmotion-codex.zip into .agents/skills/. All editions include 24 modules and 500 study descriptions. Lite includes 14 local study pairs and links to the remaining media. Source code archives include the website and are too large for Claude uploads."
