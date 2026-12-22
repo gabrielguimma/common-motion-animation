@@ -6,6 +6,8 @@
   />
 </h1>
 
+<p align="center"><a href="https://gabrielguimma.github.io/common-motion-animation/">Explore the interactive website</a> · <a href="#07-installation">Download the skill</a></p>
+
 ## 01. Overview
 
 <p align="center">
@@ -247,7 +249,7 @@ To reproduce a curve, use its [Bézier control points and YAML settings](referen
 
 **OpenAI Codex generated these 24 three-second animations**, one for each reference module in Common Motion Animations. All 24 start together. Follow a single panel through one loop, then compare it with its neighbor.
 
-[Open the full-size GIF](assets/panels/codex-24-modules.gif) · [Download the 60 fps MP4](https://github.com/gabrielguimma/common-motion-animation-/raw/refs/heads/main/assets/panels/codex-24-modules.mp4)
+[Open the full-size GIF](assets/panels/codex-24-modules.gif) · [Download the 60 fps MP4](https://github.com/gabrielguimma/common-motion-animation/raw/refs/heads/main/assets/panels/codex-24-modules.mp4)
 
 Read the panels from left to right, starting at the top.
 
@@ -287,20 +289,32 @@ Watch the render at normal speed first. Then inspect frames **20** and **79** to
   <img src="assets/panels/installation.gif" alt="SKILL.md and the references, examples and assets folders go together inside cmotion/." width="900" />
 </p>
 
+### Choose your package
+
+| Platform | Download | Installation |
+| --- | --- | --- |
+| Claude.ai | [cmotion-lite.zip](https://github.com/gabrielguimma/common-motion-animation/releases/download/v1.0.1/cmotion-lite.zip) | Upload this ZIP directly as a custom skill. Keep it compressed. |
+| Claude Code | [cmotion-claude-plugin.zip](https://github.com/gabrielguimma/common-motion-animation/releases/download/v1.0.1/cmotion-claude-plugin.zip) | Extract into `common-motion/`, run `claude --plugin-dir ./common-motion` and invoke `/common-motion:cmotion`. |
+| Codex | [cmotion-codex.zip](https://github.com/gabrielguimma/common-motion-animation/releases/download/v1.0.1/cmotion-codex.zip) | Extract into your project's `.agents/skills/`. Start a new session and invoke `$cmotion`. |
+
+All three packages contain 24 modules and 500 study descriptions. Lite includes 14 GIF and PNG pairs locally, including study 101. Links to the other visuals require internet access. Both full packages include all 500 pairs and the original references.
+
+**For Claude.ai, choose Lite.** GitHub's **Code → Download ZIP** includes the website and media library and exceeds the 30 MB upload limit.
+
 ### Get a local copy
 
-If you already have the source files, skip to [project setup](#set-up-your-project). Otherwise, [download and extract the ZIP](https://github.com/gabrielguimma/common-motion-animation-/archive/refs/heads/main.zip) or run **one** of these commands from a folder outside your video project. Each command creates a local folder named `cmotion-source`.
+If you already have the source files, skip to [project setup](#set-up-your-project). Otherwise, [download and extract the ZIP](https://github.com/gabrielguimma/common-motion-animation/archive/refs/heads/main.zip) or run **one** of these commands from a folder outside your video project. Each command creates a local folder named `cmotion-source`.
 
 | Method | Command |
 | --- | --- |
 | Local Git repository | `git clone "/path/to/local/repository" cmotion-source` |
-| HTTPS | `git clone https://github.com/gabrielguimma/common-motion-animation-.git cmotion-source` |
-| SSH with a GitHub key | `git clone git@github.com:gabrielguimma/common-motion-animation-.git cmotion-source` |
-| [GitHub CLI](https://cli.github.com/manual/gh_repo_clone) | `gh repo clone gabrielguimma/common-motion-animation- cmotion-source` |
+| HTTPS | `git clone https://github.com/gabrielguimma/common-motion-animation.git cmotion-source` |
+| SSH with a GitHub key | `git clone git@github.com:gabrielguimma/common-motion-animation.git cmotion-source` |
+| [GitHub CLI](https://cli.github.com/manual/gh_repo_clone) | `gh repo clone gabrielguimma/common-motion-animation cmotion-source` |
 
 For a local clone, replace `/path/to/local/repository` with the path to an existing Git checkout. A clone includes committed changes only. To use uncommitted edits, copy the working files directly.
 
-The final hyphen in `common-motion-animation-` is part of the repository name. For SSH, [set up your GitHub key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh) first.
+For SSH, [set up your GitHub key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh) first.
 
 ### Set up your project
 
